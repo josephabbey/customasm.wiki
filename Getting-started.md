@@ -3,7 +3,7 @@ To get started you can [try it out online](https://josephabbey.github.io/customa
 When you download the release you will get 3 files:
  - `customasm` is the linux build to use on MacOS and Unix
  - `customasm.exe` is the windows build
- - `customasm.html` is a portable standalone version of the online editor (you only need that file and a browser)
+ - `customasm.html` is a portable standalone version of the online editor (you only need that file and a browser, no need for internet)
 
 To start off you first must define your instruction set:
 ```asm
